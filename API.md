@@ -6,6 +6,8 @@ This API documentation is based on reverse engineering of the Android app. You c
 
 The Authentication API returns a JSON Web Token that the user can use to communicate with the VTM GO API.
 
+TODO
+
 ## VTM GO API
 
 The VTM GO API contains the data you need to browse the catalog and keeps track of what you've watched.
