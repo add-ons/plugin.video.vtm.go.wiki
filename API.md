@@ -416,16 +416,16 @@ The app stores it's current playing position every 10 seconds. This allows you t
 
 The Anvato Streaming API is used to request a stream to watch. You need a stream type and a stream id to select the stream you want. You can get this information from the VTM GO API.
 
+### Stream info
+
+First, you need to get stream info.
+
 It is important to specify the right HTTP headers, or the API will not give a correct reply.
 
 | Header                   | Value                                    |
 |--------------------------|------------------------------------------|
 | x-api-key                | zTxhgTEtb055Ihgw3tN158DZ0wbbaVO86lJJulMl |
 | Popcorn-SDK-Version      | 1                                        |
-
-### Stream info
-
-First, you need to get stream info.
 
 * GET `https://videoplayer-service.api.persgroep.cloud/config/movies/a123b4c0-0846-4145-83b7-f26052d0984a?startPosition=0.0&autoPlay=true`
 
