@@ -1,5 +1,3 @@
-# Inputstream Adaptive
-
 VTM GO uses MPEG-DASH with Periods for the advertisements, and this is not supported in the current version of Inputstream Adaptive on Kodi 18. You need to have an unreleased inputstream.adaptive installed for this plugin to work fine. 
 
 > Note that these builds claim to be version 2.4.0, while they are not. They might even be overridden by an older version with a higher version. A new release of inputstream.adaptive for Kodi 18 will fix this.
