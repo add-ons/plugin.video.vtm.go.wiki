@@ -13,7 +13,7 @@ VTM GO uses MPEG-DASH with Periods for the advertisements, and this is not suppo
 
 * A build by somebody else:
   * [Raspberry Pi (Openelec)](http://users.telenet.be/peno/kodi/addons/inputstream.adaptive/inputstream.adaptive.zip) (compiled by @peno64)
-  * [Vero4K+ (OSMC)](https://github.com/michaelarnauts/plugin.video.vtm.go/files/3720563/inputstream.adaptive.zip) (Make sure you clean up the /usr/lib/kodi/addons/inputstream.adaptive and /usr/share/kodi/addons/inputstream.adaptive folders. The binaries should be placed in lib, the other files in share.)
+  * [Vero4K+ (OSMC)](https://github.com/michaelarnauts/plugin.video.vtm.go/files/3896049/inputstream.adaptive-2.5.3.1.zip) (Make sure you clean up the /usr/lib/kodi/addons/inputstream.adaptive and /usr/share/kodi/addons/inputstream.adaptive folders. The binaries should be placed in lib, the other files in share.)
 
 * Or you can just compile it yourself:
 ```bash
