@@ -3,8 +3,8 @@ VTM GO uses MPEG-DASH with Periods for the advertisements, and this is not suppo
 * Download a compiled build the [inputstream.adaptive jenkins server](https://jenkins.kodi.tv/blue/organizations/jenkins/peak3d%2Finputstream.adaptive/activity?branch=Leia_backport).
   * [Android aarch64](https://jenkins.kodi.tv/job/peak3d/job/inputstream.adaptive/job/Leia_backport/3/artifact/cmake/addons/build/zips/inputstream.adaptive+android-aarch64/inputstream.adaptive-2.4.3.zip)
   * [Android armv7](https://jenkins.kodi.tv/job/peak3d/job/inputstream.adaptive/job/Leia_backport/3/artifact/cmake/addons/build/zips/inputstream.adaptive+android-armv7/inputstream.adaptive-2.4.3.zip)
-  * ~[IOS aarch64](https://jenkins.kodi.tv/job/peak3d/job/inputstream.adaptive/job/Leia_backport/3/artifact/cmake/addons/build/zips/inputstream.adaptive+ios-aarch64/inputstream.adaptive-2.4.3.zip) *(unsigned)*~
-  * ~[IOS armv7](https://jenkins.kodi.tv/job/peak3d/job/inputstream.adaptive/job/Leia_backport/3/artifact/cmake/addons/build/zips/inputstream.adaptive+ios-armv7/inputstream.adaptive-2.4.3.zip) *(unsigned)*~
+  * ~[IOS aarch64](https://jenkins.kodi.tv/job/peak3d/job/inputstream.adaptive/job/Leia_backport/3/artifact/cmake/addons/build/zips/inputstream.adaptive+ios-aarch64/inputstream.adaptive-2.4.3.zip)~ *(unsigned)*
+  * ~[IOS armv7](https://jenkins.kodi.tv/job/peak3d/job/inputstream.adaptive/job/Leia_backport/3/artifact/cmake/addons/build/zips/inputstream.adaptive+ios-armv7/inputstream.adaptive-2.4.3.zip)~ *(unsigned)*
   * [OSX 64bit](https://jenkins.kodi.tv/job/peak3d/job/inputstream.adaptive/job/Leia_backport/3/artifact/cmake/addons/build/zips/inputstream.adaptive+osx-x86_64/inputstream.adaptive-2.4.3.zip)
   * [Windows 32bit](https://jenkins.kodi.tv/job/peak3d/job/inputstream.adaptive/job/Leia_backport/3/artifact/cmake/addons/build/zips/inputstream.adaptive+windows-i686/inputstream.adaptive-2.4.3.zip)
   * [Windows 64bit](https://jenkins.kodi.tv/job/peak3d/job/inputstream.adaptive/job/Leia_backport/3/artifact/cmake/addons/build/zips/inputstream.adaptive+windows-x86_64/inputstream.adaptive-2.4.3.zip)
