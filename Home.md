@@ -14,7 +14,7 @@
 
 ## Installation
 
-> Note: For Kodi 18, you also need an updated Inputstream Adaptive. More information can be found on [the wiki](https://github.com/michaelarnauts/plugin.video.vtm.go/wiki/Inputstream-Adaptive).
+> Note: For Kodi 18, you also need an updated Inputstream Adaptive. See: [[Inputstream Adaptive]]
 
 ### Installation from the repository
 
