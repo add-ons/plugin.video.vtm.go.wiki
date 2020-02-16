@@ -8,6 +8,6 @@
 
 **This add-on is currently under development and isn't ready for use yet. The [v1.0.0 milestone](https://github.com/michaelarnauts/plugin.video.vtm.go/milestone/1) indicates what issues I think are blocking the general use of this add-on.**
 
-*plugin.video.vtm.go* is a Kodi add-on for watching live video streams and video-on-demand content available on the VTM GO platform. 
+**plugin.video.vtm.go** is a Kodi add-on for watching live video streams and video-on-demand content available on the VTM GO platform. 
 
 > Note: You will need to create an account and a profile first on the [VTM GO website](https://vtm.be/vtmgo). This add-on will also play the advertisements that are added to the streams by VTM GO.
