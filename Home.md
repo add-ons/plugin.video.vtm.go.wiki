@@ -11,20 +11,3 @@
 *plugin.video.vtm.go* is a Kodi add-on for watching live video streams and video-on-demand content available on the VTM GO platform. 
 
 > Note: You will need to create an account and a profile first on the [VTM GO website](https://vtm.be/vtmgo). This add-on will also play the advertisements that are added to the streams by VTM GO.
-
-## Installation
-
-> Note: For Kodi 18, you also need an updated Inputstream Adaptive. See: [[Inputstream Adaptive]]
-
-### Installation from the repository
-
-This is the preferred way to install this addon, since it allows Kodi to automatically update the addon when there is a new version.
-
-1. Download [repository.vtm.go-1.0.0.zip](https://github.com/michaelarnauts/repository.vtm.go/raw/master/repo/repository.vtm.go/repository.vtm.go-1.0.0.zip) on your Kodi system.
-1. Install this repository in Kodi with **Install from zip file** and select the file you just downloaded.
-1. Go to **Install from repository** and select the **VTM GO Repository**.
-1. Go to **Video add-ons** and select **VTM GO**.
-1. Hit **Install** in the Addon information screen and follow the instructions.
-
-### Manual installation
-You can also download the [latest release](https://github.com/michaelarnauts/plugin.video.vtm.go/releases) or download a [development zip](https://github.com/michaelarnauts/plugin.video.vtm.go/archive/master.zip) from Github for the latest changes.
