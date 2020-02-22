@@ -764,35 +764,3 @@ anvatoVideoJSONLoaded( {
 The reply is a JSON inside a `anvatoVideoJSONLoaded()`. We need the `published_urls[x].embed_url` and `published_urls[x].license_url`.
 
 The `embed_url` will be the MPEG-DASH manifest, the `license_url` is needed for widevine.
-
-## EPG API
-
-There is an EPG api available for the main website that we can integrate with the VTM GO Api. There are two endpoints:
-
-* `https://vtm.be/tv-gids/api/v2/broadcasts/{date}`
-  * `{date}` is a date in the format YEAR-MONTH-DAY, for example 2019-12-31
-
-* `https://vtm.be/tv-gids/api/v2/channel/{channel}`
-  * Channel is one of the following: `vtm`, `q2`, `vitaya`, `caz`, `vtm-kids`, `vtm-kids-jr` or `qmusic`
-
-TODO: document structure
-
-To get a `playableUuid` that we can use with the VTM GO api, we need to scrape `https://vtm.be/tv-gids/vtm/uitzending/{type}/{uuid}`.
-
-This url is based on `uuid` and a mapped `playableType`:
-* when playableType == `episodes` -> type is `aflevering`
-* when playableType == `movies` -> type is `film`
-* when playableType == `oneoffs` -> type is `oneoffs`
-
-Next, we need to parse window.EPG_REDUX_DATA from the HTML:
-```js
-window.EPG_REDUX_DATA={"details":{"48e2e44e-d9a6-436e-8bf5-e2278a1e02a3":{"uuid":"48e2e44e-d9a6-436e-8bf5-e2278a1e02a3","channelUuid":"d8659669-b964-414c-aa9c-e31d8d15696b","channelName":"VTM","channelLogoUrl":"https://images0.persgroep.net/rcs/Zf3yTn3Of_CPnC-ZUMnu1YYk7Pg/diocontent/148415384/_fitwidth/500?appId=da11c75db9b73ea0f41f0cd0da631c71","channelSeoKey":"vtm","playableUuid":"aa8c1cb9-7f68-4027-bb09-c529b8afcdab","from":1569050100000,"to":1569051300000,"title":"Hallo K3","live":false,"rerun":true,"imageUrl":"https://images4.persgroep.net/rcs/-KPpRoBAtbJTp4jnmPoNIlpNg5Y/diocontent/139214850/_fill/720/405?appId=da11c75db9b73ea0f41f0cd0da631c71","legalIcons":["PP"],"duration":1337,"productionYear":2010,"synopsisXS":"Josje vindt het superfijn om op Soezie te passen, de poes van Marcel. Maar het diertje ontsnapt, en Josje weet niet hoe ze dit ooit aan Marcel kan vertellen.","synopsisS":null,"synopsisM":"Josje vindt het superfijn om op Soezie te passen, de poes van Marcel. Maar het diertje ontsnapt, en Josje weet niet hoe ze dit ooit aan Marcel kan vertellen. Kristel krijgt van Rosie een visje cadeau en ze plant een eetfestijn met de meisjes en Bas. Ze weet enkel nog niet dat de visjes die Marcel vangt de lelijkste zijn die je ooit gezien hebt.","description":"Sitcom rond de meisjes van K3","playableType":"episodes","videoOnDemandLinks":[],"genre":null,"subGenres":[],"collaborators":[],"subtitle":"Van de poes en de vis","order":3,"seasonUuid":"30edeb0a-c667-4d61-94fa-be3bbb43b9b5","seasonOrder":1,"seasonTotalNumberOfEpisodes":13,"seasonDescription":"Aflevering (jaargang 1) van de sitcom rond Kristel, Karen en Josje, de drie meisjes van K3. ","programUuid":"efe1be5f-91ba-47b6-982a-b6b0f349f16d","programDescription":null,"futureBroadcasts":[],"fromIso":"2019-09-21T07:15:00","toIso":"2019-09-21T07:35:00"}},"overviewDates":{},"broadcasts":{},"channels":{},"channelDetail":{},"overview":{"activeIndex":0,"activeDate":"2019-09-14","activeTimespan":"NOW_AND_LATER"},"settings":{"baseUrl":"/tv-gids","brand":"vtm","language":"nl","tipsUrl":null,"overview":"VERTICAL","dateRangeFrom":-2,"dateRangeTo":7},"viewport":{"viewport":null,"width":0},"data":{"response":200,"error":null}};
-```
-
-We now have the following ids:
-* uuid: 48e2e44e-d9a6-436e-8bf5-e2278a1e02a3 (from epg api)
-* seasonUuid: 30edeb0a-c667-4d61-94fa-be3bbb43b9b5 (from html)
-* programUuid: efe1be5f-91ba-47b6-982a-b6b0f349f16d (from html)
-* playableUuid: aa8c1cb9-7f68-4027-bb09-c529b8afcdab (from html)
-
-This `playableUuid` can be used with the VTM GO Api.
