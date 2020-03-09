@@ -1,4 +1,10 @@
-VTM GO uses MPEG-DASH with Periods for the advertisements, and this is not supported in the current version of Inputstream Adaptive on Kodi 18. You need to have an unreleased inputstream.adaptive installed for this plugin to work fine. 
+VTM GO uses MPEG-DASH with Periods for the advertisements. Support for this is recently added to Inputstream Adaptive 2.4.3, but it is still a bit rough around the edges.
+
+Most Kodi 18 installs can install this updated version, but not all of them. You can find the details in [this table](https://github.com/peak3d/inputstream.adaptive/wiki/Stakeholders#platforms).
+
+## Manually compiling Inputstream Adaptive
+
+The preferred way is to update Inputstream Adaptive trough your Kodi installation, or trough a package update. Almost all installs of Kodi should be able to upgrade this way. If this is not the case, you might want to try to install a manually compiled version.
 
 * Download a compiled build the [inputstream.adaptive jenkins server](https://jenkins.kodi.tv/blue/organizations/jenkins/peak3d%2Finputstream.adaptive/activity?branch=Leia_backport).
   * [Android aarch64](https://jenkins.kodi.tv/job/peak3d/job/inputstream.adaptive/job/Leia_backport/3/artifact/cmake/addons/build/zips/inputstream.adaptive+android-aarch64/inputstream.adaptive-2.4.3.zip)
