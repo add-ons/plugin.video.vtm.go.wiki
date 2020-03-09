@@ -1,4 +1,5 @@
 **User Documentation**
+- [[Home]]
 - [[Installation]]
 - [[Inputstream Adaptive]]
 
