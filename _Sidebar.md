@@ -5,6 +5,7 @@
 
 **Development**
 - [[API]]
+- [[API:Authentication-API]]
 - [[API:-EPG]]
 
 <!---
