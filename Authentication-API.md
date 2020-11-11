@@ -1,5 +1,3 @@
-# Authentication API
-
 The Authentication API returns a JSON Web Token that the user can use to communicate with the VTM GO API.  
 The required parameters to get such token are:  
 - A valid username in the form of a email address (john.doe@vtm.be)
