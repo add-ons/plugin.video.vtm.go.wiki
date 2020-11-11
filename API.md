@@ -4,9 +4,8 @@ This API documentation is based on reverse engineering of the Android app. You c
 
 ## Authentication API
 
-The Authentication API returns a JSON Web Token that the user can use to communicate with the VTM GO API.
+See [[Authentication API|Authentication-API]] for an in depth description.
 
-TODO
 
 ## VTM GO API
 
