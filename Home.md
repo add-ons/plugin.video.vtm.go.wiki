@@ -44,8 +44,3 @@ Stem daarna toe om deze locaties te scannen.
     * Kies informatieleverancier: **Local information only**
     * Geselecteerde map bevat één enkele serie: **Uit**
     * Locatie uitsluiten van bibliotheekupdates: **Uit**
-
-## Disclaimer
-
-This add-on is not officially commissioned/supported by DPG Media and is provided 'as is' without any warranty of any kind.
-The VTM GO name, VTM GO logo, channel names and icons are property of DPG Media and are used according to the fair use policy.
