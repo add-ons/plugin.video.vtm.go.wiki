@@ -1,5 +1,3 @@
-## Installation
-
 This is the preferred way to install this addon, since it allows Kodi to automatically update the addon when there is a new version.
 
 1. Go to **Addons**, select **Install from repository** and select the **Kodi Add-on repository**.
