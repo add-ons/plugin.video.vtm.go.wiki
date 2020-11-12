@@ -1,1 +1,1 @@
-Feel free to add to or improve this Wiki space.
+This add-on is not officially commissioned/supported by DPG Media and is provided 'as is' without any warranty of any kind. The VTM GO name, VTM GO logo, channel names and icons are property of DPG Media and are used according to the fair use policy.
