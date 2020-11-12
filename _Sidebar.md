@@ -1,7 +1,7 @@
 [[Wiki Homepage|Home]]
 
 **User documentation:**
-- [[Installation]]
+- [[Installatie]]
 
 **Development:**
 - [[API]]
