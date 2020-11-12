@@ -6,6 +6,6 @@ This is the preferred way to install this addon, since it allows Kodi to automat
 1. Go to **Video add-ons** and select **VTM GO**.
 1. Hit **Install** in the Addon information screen and follow the instructions.
 
-## Manual installation
+### Manual installation
 
-You can also download the [latest release](https://github.com/michaelarnauts/plugin.video.vtm.go/releases) or download a [development zip](https://github.com/michaelarnauts/plugin.video.vtm.go/archive/master.zip) from Github for the latest changes.
+You can also download the [latest release](https://github.com/add-ons/plugin.video.vtm.go/releases) or download a [development zip](https://github.com/add-ons/plugin.video.vtm.go/archive/master.zip) from Github for the latest changes.
