@@ -2,6 +2,7 @@
 
 **User documentation:**
 - [[Installatie]]
+- [[Integratie met Kodi|Integratie-met-kodi]]
 
 **Development:**
 - [[API]]
