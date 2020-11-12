@@ -17,7 +17,7 @@ It is important to specify the right HTTP headers, or the API will not give a co
 
 | Header                   | Value       |
 |--------------------------|-------------|
-| x-app-version            | 5           |
+| x-app-version            | 8           |
 | x-persgroep-mobile-app   | true        |
 | x-persgroep-os           | android     |
 | x-persgroep-os-version   | 23          |
