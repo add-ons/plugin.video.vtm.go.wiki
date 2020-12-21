@@ -15,7 +15,7 @@ onderstaande locatie in door **< Geen >** te kiezen. Geef vervolgens de naam op 
 Stem daarna toe om deze locaties te scannen.
 
 * Films:
-  * Locatie: `plugin://plugin.video.vtm.go/library/movies/`
+  * Locatie: `plugin://plugin.video.vtm.go/library/movies/` _(let op de `/` op het einde)_
   * Naam: **VTM GO - Films**
   * Opties:
     * Deze map bevat: **Speelfilms**
@@ -25,7 +25,7 @@ Stem daarna toe om deze locaties te scannen.
     * Locatie uitsluiten van bibliotheekupdates: **Uit**
 
 * Series:
-  * Locatie: `plugin://plugin.video.vtm.go/library/tvshows/`
+  * Locatie: `plugin://plugin.video.vtm.go/library/tvshows/` _(let op de `/` op het einde)_
   * Naam: **VTM GO - Series**
   * Opties:
     * Deze map bevat: **Series**
